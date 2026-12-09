@@ -1,0 +1,46 @@
+quantity,corner,temp_C,old_calc_snm_mV,corrected_mV
+"hold, VDD 0.7 V",tt,-40,282.06,282.05
+"hold, VDD 0.7 V",tt,27,265.22,265.18
+"hold, VDD 0.7 V",tt,85,249.4,249.37
+"hold, VDD 0.7 V",ss,-40,202.59,202.54
+"hold, VDD 0.7 V",ss,27,303.3,303.24
+"hold, VDD 0.7 V",ss,85,288.73,288.73
+"hold, VDD 0.7 V",ff,-40,267.87,267.87
+"hold, VDD 0.7 V",ff,27,253.85,253.81
+"hold, VDD 0.7 V",ff,85,238.86,238.8
+"hold, VDD 0.7 V",sf,-40,117.53,117.53
+"hold, VDD 0.7 V",sf,27,175.17,175.16
+"hold, VDD 0.7 V",sf,85,204.86,204.83
+"hold, VDD 0.7 V",fs,-40,116.05,116.03
+"hold, VDD 0.7 V",fs,27,105.26,105.25
+"hold, VDD 0.7 V",fs,85,93.73,93.71
+"hold, VDD 0.8 V",tt,-40,338.81,338.81
+"hold, VDD 0.8 V",tt,27,322.65,322.65
+"hold, VDD 0.8 V",tt,85,306.67,306.61
+"hold, VDD 0.8 V",ss,-40,298.23,298.23
+"hold, VDD 0.8 V",ss,27,352.75,352.73
+"hold, VDD 0.8 V",ss,85,337.69,337.68
+"hold, VDD 0.8 V",ff,-40,328.4,328.34
+"hold, VDD 0.8 V",ff,27,312.83,312.83
+"hold, VDD 0.8 V",ff,85,295.67,295.62
+"hold, VDD 0.8 V",sf,-40,185.13,185.13
+"hold, VDD 0.8 V",sf,27,226.07,226.05
+"hold, VDD 0.8 V",sf,85,252.77,252.77
+"hold, VDD 0.8 V",fs,-40,182.39,182.37
+"hold, VDD 0.8 V",fs,27,0.01,170.05
+"hold, VDD 0.8 V",fs,85,0.0,156.32
+"read (WL 1.6 V, VDD 1.8 V)",tt,-40,0.0,442.31
+"read (WL 1.6 V, VDD 1.8 V)",tt,27,421.99,421.9
+"read (WL 1.6 V, VDD 1.8 V)",tt,85,406.06,406.04
+"read (WL 1.6 V, VDD 1.8 V)",ss,-40,0.0,478.72
+"read (WL 1.6 V, VDD 1.8 V)",ss,27,464.51,464.51
+"read (WL 1.6 V, VDD 1.8 V)",ss,85,450.6,450.45
+"read (WL 1.6 V, VDD 1.8 V)",ff,-40,388.06,387.97
+"read (WL 1.6 V, VDD 1.8 V)",ff,27,368.26,368.13
+"read (WL 1.6 V, VDD 1.8 V)",ff,85,353.98,353.8
+"read (WL 1.6 V, VDD 1.8 V)",sf,-40,329.3,329.04
+"read (WL 1.6 V, VDD 1.8 V)",sf,27,299.12,298.92
+"read (WL 1.6 V, VDD 1.8 V)",sf,85,276.51,276.43
+"read (WL 1.6 V, VDD 1.8 V)",fs,-40,0.0,548.18
+"read (WL 1.6 V, VDD 1.8 V)",fs,27,0.0,533.48
+"read (WL 1.6 V, VDD 1.8 V)",fs,85,516.5,516.46

@@ -1,0 +1,3 @@
+mode,corner,temp_C,vdd_V,wpu,wpd,wax,l,lobe1_mV,lobe2_mV,snm_mV
+read,sf,-40.0,0.6,0.42,0.84,0.42,0.15,9.04,9.04,9.04
+read,sf,125.0,0.6,0.42,0.84,0.42,0.15,64.7,64.7,64.7
